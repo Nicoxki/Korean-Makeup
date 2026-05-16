@@ -1,0 +1,85 @@
+body{
+    font-family: "Nunito", sans-serif;
+    background-color: #FEFD99;
+    margin: 0;
+    text-align: center;
+}
+
+/* HEADER */
+.header{
+    background-color: #9ED3DC;
+    padding: 20px;
+}
+
+.logo{
+    color: #CA6180;
+    font-family: "Lilita One", cursive;
+}
+
+.menu a{
+    color: #CA6180;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* TITULOS */
+.titulo-principal{
+    color: #CA6180;
+    font-family: "Lilita One", cursive;
+    font-size: 40px;
+}
+
+.subtitulo{
+    color: #CA6180;
+    font-family: "Lilita One", cursive;
+}
+
+/* PARRAFOS */
+.texto{
+    color: black;
+}
+
+/* SECCIONES */
+.principal{
+    padding: 30px;
+}
+
+.productos{
+    background-color: #FCB7C7;
+    padding: 30px;
+}
+
+.about{
+    background-color: #9ED3DC;
+    padding: 30px;
+}
+
+/* FLEXBOX */
+.contenedor-productos{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* CARDS */
+.producto{
+    width: 200px;
+    background-color: white;
+    padding: 20px;
+    border: 2px solid #CA6180;
+    margin: 10px;
+}
+
+.producto img{
+    width: 100%;
+}
+
+/* FOOTER */
+.footer{
+    background-color: #CA6180;
+    padding: 20px;
+}
+
+.footer p{
+    color: white;
+}
